@@ -1,0 +1,11 @@
+.report-table { overflow-wrap: anywhere; }
+.report-table table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.report-table caption { text-align: left; padding: .5rem 0; font-weight: 650; }
+.report-table th, .report-table td {
+  padding: .42rem .55rem; border: 1px solid #7b8a9955; text-align: right;
+}
+.report-table th:first-child { text-align: left; }
+.report-table thead, .report-table tbody tr:nth-child(even) { background: #7b8a991a; }
+@media (max-width: 480px) {
+  .report-table th, .report-table td { padding: .3rem .25rem; font-size: .86rem; }
+}
